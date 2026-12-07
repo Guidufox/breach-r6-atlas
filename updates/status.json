@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-11-30T23:13:41.562106+00:00",
-  "lastSuccess": "2026-11-30T23:13:41.562106+00:00",
+  "checkedAt": "2026-12-07T23:41:45.537451+00:00",
+  "lastSuccess": "2026-12-07T23:41:45.537451+00:00",
   "sourceStatus": "ok",
   "source": "https://www.r6calls.com/data/dataMap.json",
   "pending": [
     {
       "id": "bank",
       "installed": 11,
-      "available": 12
+      "available": 13
     },
     {
       "id": "border",
